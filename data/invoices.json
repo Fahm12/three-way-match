@@ -1,0 +1,676 @@
+[
+ {
+  "invoice_id": "INV-28585",
+  "vendor": "شركة النيل للتقنية",
+  "po_ref": "PO-8411",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "description": "شاشة 27 بوصة",
+    "qty": 5,
+    "unit_price": 2038.75,
+    "amount": 10193.75
+   },
+   {
+    "description": "كيبورد عربي",
+    "qty": 2,
+    "unit_price": 750.87,
+    "amount": 1501.74
+   },
+   {
+    "description": "خدمة صيانة شهرية",
+    "qty": 5,
+    "unit_price": 2525.08,
+    "amount": 12625.4
+   },
+   {
+    "description": "كرسي مكتب دوار",
+    "qty": 2,
+    "unit_price": 390.08,
+    "amount": 780.16
+   }
+  ],
+  "subtotal": 25101.05,
+  "vat": 3514.15,
+  "total": 28615.2
+ },
+ {
+  "invoice_id": "INV-95710",
+  "vendor": "شركة النيل للتقنية",
+  "po_ref": "PO-2485",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 10,
+    "unit_price": 4400.52,
+    "amount": 44005.2
+   }
+  ],
+  "subtotal": 44005.2,
+  "vat": 6160.73,
+  "total": 50165.93
+ },
+ {
+  "invoice_id": "INV-14673",
+  "vendor": "شركة النيل للتقنية",
+  "po_ref": "PO-3580",
+  "date": "2026-11-22",
+  "lines": [
+   {
+    "description": "ورق تصوير A4 رزمة 500",
+    "qty": 40,
+    "unit_price": 2120.6,
+    "amount": 84824.0
+   }
+  ],
+  "subtotal": 84824.0,
+  "vat": 11875.36,
+  "total": 96699.36
+ },
+ {
+  "invoice_id": "INV-87458",
+  "vendor": "شركة النيل للتقنية",
+  "po_ref": "",
+  "date": "2026-11-10",
+  "lines": [
+   {
+    "description": "عقد دعم فني سنوي",
+    "qty": 1,
+    "unit_price": 3273.4,
+    "amount": 3273.4
+   }
+  ],
+  "subtotal": 3273.4,
+  "vat": 458.28,
+  "total": 3731.68
+ },
+ {
+  "invoice_id": "INV-82255",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "po_ref": "PO-9188",
+  "date": "2026-11-03",
+  "lines": [
+   {
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 5,
+    "unit_price": 2624.38,
+    "amount": 13121.9
+   }
+  ],
+  "subtotal": 13121.9,
+  "vat": 1837.07,
+  "total": 14958.97
+ },
+ {
+  "invoice_id": "INV-20905",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "po_ref": "PO-9188",
+  "date": "2026-11-04",
+  "lines": [
+   {
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 5,
+    "unit_price": 2624.38,
+    "amount": 13121.9
+   }
+  ],
+  "subtotal": 13121.9,
+  "vat": 1837.07,
+  "total": 14958.97
+ },
+ {
+  "invoice_id": "INV-24129",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "po_ref": "PO-5161",
+  "date": "2026-11-13",
+  "lines": [
+   {
+    "description": "حبر طابعة أسود",
+    "qty": 10,
+    "unit_price": 1166.82,
+    "amount": 11668.2
+   },
+   {
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 10,
+    "unit_price": 3068.66,
+    "amount": 30686.6
+   }
+  ],
+  "subtotal": 42354.8,
+  "vat": 5929.67,
+  "total": 48284.47
+ },
+ {
+  "invoice_id": "INV-37984",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "po_ref": "PO-5766",
+  "date": "2026-11-15",
+  "lines": [
+   {
+    "description": "ورق تصوير A4 رزمة 500",
+    "qty": 1,
+    "unit_price": 3798.51,
+    "amount": 3798.51
+   }
+  ],
+  "subtotal": 3798.51,
+  "vat": 531.79,
+  "total": 4330.3
+ },
+ {
+  "invoice_id": "INV-11985",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "po_ref": "PO-4436",
+  "date": "2026-11-04",
+  "lines": [
+   {
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 5,
+    "unit_price": 3921.73,
+    "amount": 19608.65
+   },
+   {
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 5,
+    "unit_price": 306.06,
+    "amount": 1530.3
+   },
+   {
+    "description": "كرسي مكتب دوار",
+    "qty": 2,
+    "unit_price": 3117.37,
+    "amount": 6234.74
+   },
+   {
+    "description": "كابل شبكة 3 متر",
+    "qty": 3,
+    "unit_price": 362.27,
+    "amount": 1086.81
+   }
+  ],
+  "subtotal": 28460.5,
+  "vat": 3984.47,
+  "total": 32444.97
+ },
+ {
+  "invoice_id": "INV-33288",
+  "vendor": "النور للخدمات السحابية",
+  "po_ref": "",
+  "date": "2026-11-06",
+  "lines": [
+   {
+    "description": "عقد دعم فني سنوي",
+    "qty": 1,
+    "unit_price": 2347.64,
+    "amount": 2347.64
+   },
+   {
+    "description": "ترخيص برنامج أرشفة",
+    "qty": 5,
+    "unit_price": 3893.71,
+    "amount": 19468.55
+   },
+   {
+    "description": "وحدة تخزين شبكية 8 تيرا",
+    "qty": 5,
+    "unit_price": 2042.01,
+    "amount": 10210.05
+   }
+  ],
+  "subtotal": 32026.24,
+  "vat": 4483.67,
+  "total": 36509.91
+ },
+ {
+  "invoice_id": "INV-12573",
+  "vendor": "النور للخدمات السحابية",
+  "po_ref": "PO-7469",
+  "date": "2026-11-16",
+  "lines": [
+   {
+    "description": "خدمة صيانة شهرية",
+    "qty": 1,
+    "unit_price": 1090.13,
+    "amount": 1090.13
+   },
+   {
+    "description": "نسخ احتياطي شهري",
+    "qty": 10,
+    "unit_price": 1227.02,
+    "amount": 12270.2
+   }
+  ],
+  "subtotal": 13360.33,
+  "vat": 1870.45,
+  "total": 15230.78
+ },
+ {
+  "invoice_id": "INV-37618",
+  "vendor": "النور للخدمات السحابية",
+  "po_ref": "PO-7469",
+  "date": "2026-11-17",
+  "lines": [
+   {
+    "description": "خدمة صيانة شهرية",
+    "qty": 1,
+    "unit_price": 1090.13,
+    "amount": 1090.13
+   },
+   {
+    "description": "نسخ احتياطي شهري",
+    "qty": 10,
+    "unit_price": 1227.02,
+    "amount": 12270.2
+   }
+  ],
+  "subtotal": 13360.33,
+  "vat": 1870.45,
+  "total": 15230.78
+ },
+ {
+  "invoice_id": "INV-67873",
+  "vendor": "النور للخدمات السحابية",
+  "po_ref": "PO-4068",
+  "date": "2026-11-15",
+  "lines": [
+   {
+    "description": "أظرف بريد كبيرة",
+    "qty": 1,
+    "unit_price": 3957.37,
+    "amount": 3957.37
+   }
+  ],
+  "subtotal": 3957.37,
+  "vat": 554.03,
+  "total": 4511.4
+ },
+ {
+  "invoice_id": "INV-58322",
+  "vendor": "النور للخدمات السحابية",
+  "po_ref": "PO-5231",
+  "date": "2026-11-03",
+  "lines": [
+   {
+    "description": "حبر طابعة أسود",
+    "qty": 40,
+    "unit_price": 1339.35,
+    "amount": 53574.0
+   },
+   {
+    "description": "شاشة 27 بوصة",
+    "qty": 1,
+    "unit_price": 374.12,
+    "amount": 374.12
+   },
+   {
+    "description": "شاشة 27 بوصة",
+    "qty": 20,
+    "unit_price": 983.41,
+    "amount": 19668.2
+   }
+  ],
+  "subtotal": 73616.32,
+  "vat": 10306.28,
+  "total": 83922.6
+ },
+ {
+  "invoice_id": "INV-90012",
+  "vendor": "شركة الدلتا للتجارة",
+  "po_ref": "PO-7089",
+  "date": "2026-11-22",
+  "lines": [
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 2,
+    "unit_price": 3837.15,
+    "amount": 7674.3
+   },
+   {
+    "description": "اشتراك استضافة سنوي",
+    "qty": 40,
+    "unit_price": 2304.67,
+    "amount": 92186.8
+   },
+   {
+    "description": "دباسة مكتب",
+    "qty": 5,
+    "unit_price": 743.57,
+    "amount": 3717.85
+   },
+   {
+    "description": "اشتراك استضافة سنوي",
+    "qty": 3,
+    "unit_price": 3635.07,
+    "amount": 10905.21
+   }
+  ],
+  "subtotal": 114484.16,
+  "vat": 16027.78,
+  "total": 130511.94
+ },
+ {
+  "invoice_id": "INV-73244",
+  "vendor": "شركة الدلتا للتجارة",
+  "po_ref": "",
+  "date": "2026-11-09",
+  "lines": [
+   {
+    "description": "جهاز عرض محمول 4K",
+    "qty": 2,
+    "unit_price": 427.53,
+    "amount": 855.06
+   },
+   {
+    "description": "جهاز عرض محمول 4K",
+    "qty": 1,
+    "unit_price": 2659.31,
+    "amount": 2659.31
+   },
+   {
+    "description": "خدمة تدريب مخصصة",
+    "qty": 1,
+    "unit_price": 3751.18,
+    "amount": 3751.18
+   }
+  ],
+  "subtotal": 7265.55,
+  "vat": 1017.18,
+  "total": 8282.73
+ },
+ {
+  "invoice_id": "INV-90723",
+  "vendor": "شركة الدلتا للتجارة",
+  "po_ref": "PO-7416",
+  "date": "2026-11-11",
+  "lines": [
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 40,
+    "unit_price": 3620.72,
+    "amount": 144828.8
+   },
+   {
+    "description": "نسخ احتياطي شهري",
+    "qty": 3,
+    "unit_price": 2087.5,
+    "amount": 6262.5
+   },
+   {
+    "description": "دباسة مكتب",
+    "qty": 20,
+    "unit_price": 3909.06,
+    "amount": 78181.2
+   },
+   {
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 2,
+    "unit_price": 1925.01,
+    "amount": 3850.02
+   }
+  ],
+  "subtotal": 233122.52,
+  "vat": 32637.15,
+  "total": 265759.67
+ },
+ {
+  "invoice_id": "INV-90517",
+  "vendor": "شركة الدلتا للتجارة",
+  "po_ref": "PO-7416",
+  "date": "2026-11-12",
+  "lines": [
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 40,
+    "unit_price": 3620.72,
+    "amount": 144828.8
+   },
+   {
+    "description": "نسخ احتياطي شهري",
+    "qty": 3,
+    "unit_price": 2087.5,
+    "amount": 6262.5
+   },
+   {
+    "description": "دباسة مكتب",
+    "qty": 20,
+    "unit_price": 3909.06,
+    "amount": 78181.2
+   },
+   {
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 2,
+    "unit_price": 1925.01,
+    "amount": 3850.02
+   }
+  ],
+  "subtotal": 233122.52,
+  "vat": 32637.15,
+  "total": 265759.67
+ },
+ {
+  "invoice_id": "INV-17924",
+  "vendor": "شركة الدلتا للتجارة",
+  "po_ref": "PO-2214",
+  "date": "2026-11-11",
+  "lines": [
+   {
+    "description": "حبر طابعة أسود",
+    "qty": 2,
+    "unit_price": 2999.71,
+    "amount": 5999.42
+   },
+   {
+    "description": "أظرف بريد كبيرة",
+    "qty": 3,
+    "unit_price": 1654.53,
+    "amount": 4963.59
+   }
+  ],
+  "subtotal": 10963.01,
+  "vat": 1534.82,
+  "total": 12497.83
+ },
+ {
+  "invoice_id": "INV-78411",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "po_ref": "PO-1763",
+  "date": "2026-11-08",
+  "lines": [
+   {
+    "description": "دباسة مكتب",
+    "qty": 3,
+    "unit_price": 2386.78,
+    "amount": 7160.34
+   },
+   {
+    "description": "نسخ احتياطي شهري",
+    "qty": 1,
+    "unit_price": 1458.15,
+    "amount": 1458.15
+   },
+   {
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 5,
+    "unit_price": 3922.27,
+    "amount": 19611.35
+   }
+  ],
+  "subtotal": 28229.84,
+  "vat": 3952.18,
+  "total": 32182.02
+ },
+ {
+  "invoice_id": "INV-50868",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "po_ref": "PO-3299",
+  "date": "2026-11-21",
+  "lines": [
+   {
+    "description": "كابل شبكة 3 متر",
+    "qty": 1,
+    "unit_price": 1907.05,
+    "amount": 1907.05
+   }
+  ],
+  "subtotal": 1907.05,
+  "vat": 266.99,
+  "total": 2174.04
+ },
+ {
+  "invoice_id": "INV-51799",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "po_ref": "",
+  "date": "2026-11-03",
+  "lines": [
+   {
+    "description": "جهاز عرض محمول 4K",
+    "qty": 1,
+    "unit_price": 2374.84,
+    "amount": 2374.84
+   }
+  ],
+  "subtotal": 2374.84,
+  "vat": 332.48,
+  "total": 2707.32
+ },
+ {
+  "invoice_id": "INV-20180",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "po_ref": "PO-7025",
+  "date": "2026-11-04",
+  "lines": [
+   {
+    "description": "كابل شبكة 3 متر",
+    "qty": 40,
+    "unit_price": 3854.07,
+    "amount": 154162.8
+   },
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 3,
+    "unit_price": 353.43,
+    "amount": 1060.29
+   }
+  ],
+  "subtotal": 155223.09,
+  "vat": 21731.23,
+  "total": 176954.32
+ },
+ {
+  "invoice_id": "INV-64677",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "po_ref": "PO-7025",
+  "date": "2026-11-05",
+  "lines": [
+   {
+    "description": "كابل شبكة 3 متر",
+    "qty": 40,
+    "unit_price": 3854.07,
+    "amount": 154162.8
+   },
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 3,
+    "unit_price": 353.43,
+    "amount": 1060.29
+   }
+  ],
+  "subtotal": 155223.09,
+  "vat": 21731.23,
+  "total": 176954.32
+ },
+ {
+  "invoice_id": "INV-86372",
+  "vendor": "الوادي للحلول الرقمية",
+  "po_ref": "PO-1495",
+  "date": "2026-11-18",
+  "lines": [
+   {
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 10,
+    "unit_price": 2654.13,
+    "amount": 26541.3
+   }
+  ],
+  "subtotal": 26541.3,
+  "vat": 3715.78,
+  "total": 30257.08
+ },
+ {
+  "invoice_id": "INV-43712",
+  "vendor": "الوادي للحلول الرقمية",
+  "po_ref": "PO-1203",
+  "date": "2026-11-22",
+  "lines": [
+   {
+    "description": "حبر طابعة أسود",
+    "qty": 1,
+    "unit_price": 421.38,
+    "amount": 421.38
+   }
+  ],
+  "subtotal": 421.38,
+  "vat": 58.99,
+  "total": 480.37
+ },
+ {
+  "invoice_id": "INV-73039",
+  "vendor": "الوادي للحلول الرقمية",
+  "po_ref": "PO-7819",
+  "date": "2026-11-13",
+  "lines": [
+   {
+    "description": "ماوس لاسلكي",
+    "qty": 20,
+    "unit_price": 2781.21,
+    "amount": 55624.2
+   },
+   {
+    "description": "كيبورد عربي",
+    "qty": 5,
+    "unit_price": 1858.55,
+    "amount": 9292.75
+   },
+   {
+    "description": "كيبورد عربي",
+    "qty": 1,
+    "unit_price": 2082.01,
+    "amount": 2082.01
+   },
+   {
+    "description": "حبر طابعة أسود",
+    "qty": 1,
+    "unit_price": 1251.29,
+    "amount": 1251.29
+   }
+  ],
+  "subtotal": 68250.25,
+  "vat": 9555.04,
+  "total": 77805.29
+ },
+ {
+  "invoice_id": "INV-73739",
+  "vendor": "الوادي للحلول الرقمية",
+  "po_ref": "",
+  "date": "2026-11-10",
+  "lines": [
+   {
+    "description": "جهاز عرض محمول 4K",
+    "qty": 2,
+    "unit_price": 1644.96,
+    "amount": 3289.92
+   },
+   {
+    "description": "عقد دعم فني سنوي",
+    "qty": 1,
+    "unit_price": 2688.29,
+    "amount": 2688.29
+   }
+  ],
+  "subtotal": 5978.21,
+  "vat": 836.95,
+  "total": 6815.16
+ }
+]

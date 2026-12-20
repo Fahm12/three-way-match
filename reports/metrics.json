@@ -1,0 +1,700 @@
+{
+  "scored": {
+    "invoices": 28,
+    "correct": 28,
+    "accuracy": 1.0,
+    "per_label": {
+      "clean": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "price_variance": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "qty_variance": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "no_po": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "duplicate": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  "hard": {
+    "scored": {
+      "invoices": 28,
+      "correct": 28,
+      "accuracy": 1.0,
+      "per_label": {
+        "clean": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "price_variance": {
+          "tp": 13,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qty_variance": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "no_po": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "duplicate": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    }
+  },
+  "hostile": {
+    "scored": {
+      "invoices": 28,
+      "correct": 12,
+      "accuracy": 0.4286,
+      "per_label": {
+        "clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null
+        },
+        "price_variance": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714
+        },
+        "qty_variance": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333
+        },
+        "no_po": {
+          "tp": 5,
+          "fp": 16,
+          "fn": 0,
+          "precision": 0.2381,
+          "recall": 1.0,
+          "f1": 0.3846
+        },
+        "duplicate": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    "exceptions": [
+      {
+        "invoice_id": "INV-28585",
+        "vendor": "شركة النيل للتقنية",
+        "total": 28615.2,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: monitor 27 inch",
+          "line not on the order: لوحة مفاتيح عربية",
+          "line not on the order: عقد صيانة شهري"
+        ],
+        "po_id": "PO-8411"
+      },
+      {
+        "invoice_id": "INV-95710",
+        "vendor": "شركة النيل للتقنية",
+        "total": 50165.93,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: فأرة بدون سلك"
+        ],
+        "po_id": "PO-2485"
+      },
+      {
+        "invoice_id": "INV-14673",
+        "vendor": "شركة النيل للتقنية",
+        "total": 96699.36,
+        "label": "qty_variance",
+        "reasons": [
+          "ورق طباعة أبيض A4: billed 40, received 39"
+        ],
+        "po_id": "PO-3580"
+      },
+      {
+        "invoice_id": "INV-87458",
+        "vendor": "شركة النيل للتقنية",
+        "total": 3731.68,
+        "label": "no_po",
+        "reasons": [
+          "no purchase order covers this supplier and these lines"
+        ]
+      },
+      {
+        "invoice_id": "INV-82255",
+        "vendor": "مؤسسة الأمل للتوريدات",
+        "total": 14958.97,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: قرص صلب خارجي"
+        ],
+        "po_id": "PO-9188"
+      },
+      {
+        "invoice_id": "INV-20905",
+        "vendor": "مؤسسة الأمل للتوريدات",
+        "total": 14958.97,
+        "label": "duplicate",
+        "reasons": [
+          "same supplier and total as INV-82255 within 7 days"
+        ]
+      },
+      {
+        "invoice_id": "INV-24129",
+        "vendor": "مؤسسة الأمل للتوريدات",
+        "total": 48284.47,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: قرص صلب خارجي"
+        ],
+        "po_id": "PO-5161"
+      },
+      {
+        "invoice_id": "INV-37984",
+        "vendor": "مؤسسة الأمل للتوريدات",
+        "total": 4330.3,
+        "label": "price_variance",
+        "reasons": [
+          "ورق طباعة أبيض A4: billed at 3798.51, ordered at 3391.53"
+        ],
+        "po_id": "PO-5766"
+      },
+      {
+        "invoice_id": "INV-11985",
+        "vendor": "مؤسسة الأمل للتوريدات",
+        "total": 32444.97,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: قرص صلب خارجي",
+          "line not on the order: سلك شبكة ثلاث امتار"
+        ],
+        "po_id": "PO-4436"
+      },
+      {
+        "invoice_id": "INV-33288",
+        "vendor": "النور للخدمات السحابية",
+        "total": 36509.91,
+        "label": "no_po",
+        "reasons": [
+          "no purchase order covers this supplier and these lines"
+        ]
+      },
+      {
+        "invoice_id": "INV-12573",
+        "vendor": "النور للخدمات السحابية",
+        "total": 15230.78,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: عقد صيانة شهري"
+        ],
+        "po_id": "PO-7469"
+      },
+      {
+        "invoice_id": "INV-37618",
+        "vendor": "النور للخدمات السحابية",
+        "total": 15230.78,
+        "label": "duplicate",
+        "reasons": [
+          "same supplier and total as INV-12573 within 7 days"
+        ]
+      },
+      {
+        "invoice_id": "INV-67873",
+        "vendor": "النور للخدمات السحابية",
+        "total": 4511.4,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: مظاريف مراسلات"
+        ],
+        "po_id": "PO-4068"
+      },
+      {
+        "invoice_id": "INV-58322",
+        "vendor": "النور للخدمات السحابية",
+        "total": 83922.6,
+        "label": "no_po",
+        "reasons": [
+          "خرطوشة حبر أسود: billed at 1339.35, ordered at 1195.85",
+          "line not on the order: monitor 27 inch",
+          "line not on the order: monitor 27 inch"
+        ],
+        "po_id": "PO-5231"
+      },
+      {
+        "invoice_id": "INV-90012",
+        "vendor": "شركة الدلتا للتجارة",
+        "total": 130511.94,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: فأرة بدون سلك",
+          "line not on the order: استضافة موقع لمدة سنة",
+          "line not on the order: ماكينة تدبيس",
+          "line not on the order: استضافة موقع لمدة سنة"
+        ],
+        "po_id": "PO-7089"
+      },
+      {
+        "invoice_id": "INV-73244",
+        "vendor": "شركة الدلتا للتجارة",
+        "total": 8282.73,
+        "label": "no_po",
+        "reasons": [
+          "no purchase order covers this supplier and these lines"
+        ]
+      },
+      {
+        "invoice_id": "INV-90723",
+        "vendor": "شركة الدلتا للتجارة",
+        "total": 265759.67,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: فأرة بدون سلك",
+          "line not on the order: ماكينة تدبيس"
+        ],
+        "po_id": "PO-7416"
+      },
+      {
+        "invoice_id": "INV-90517",
+        "vendor": "شركة الدلتا للتجارة",
+        "total": 265759.67,
+        "label": "duplicate",
+        "reasons": [
+          "same supplier and total as INV-90723 within 7 days"
+        ]
+      },
+      {
+        "invoice_id": "INV-17924",
+        "vendor": "شركة الدلتا للتجارة",
+        "total": 12497.83,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: مظاريف مراسلات"
+        ],
+        "po_id": "PO-2214"
+      },
+      {
+        "invoice_id": "INV-78411",
+        "vendor": "الصفا للأجهزة المكتبية",
+        "total": 32182.02,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: ماكينة تدبيس"
+        ],
+        "po_id": "PO-1763"
+      },
+      {
+        "invoice_id": "INV-50868",
+        "vendor": "الصفا للأجهزة المكتبية",
+        "total": 2174.04,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: سلك شبكة ثلاث امتار"
+        ],
+        "po_id": "PO-3299"
+      },
+      {
+        "invoice_id": "INV-51799",
+        "vendor": "الصفا للأجهزة المكتبية",
+        "total": 2707.32,
+        "label": "no_po",
+        "reasons": [
+          "no purchase order covers this supplier and these lines"
+        ]
+      },
+      {
+        "invoice_id": "INV-20180",
+        "vendor": "الصفا للأجهزة المكتبية",
+        "total": 176954.32,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: سلك شبكة ثلاث امتار",
+          "line not on the order: فأرة بدون سلك"
+        ],
+        "po_id": "PO-7025"
+      },
+      {
+        "invoice_id": "INV-64677",
+        "vendor": "الصفا للأجهزة المكتبية",
+        "total": 176954.32,
+        "label": "duplicate",
+        "reasons": [
+          "same supplier and total as INV-20180 within 7 days"
+        ]
+      },
+      {
+        "invoice_id": "INV-86372",
+        "vendor": "الوادي للحلول الرقمية",
+        "total": 30257.08,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: قرص صلب خارجي"
+        ],
+        "po_id": "PO-1495"
+      },
+      {
+        "invoice_id": "INV-43712",
+        "vendor": "الوادي للحلول الرقمية",
+        "total": 480.37,
+        "label": "price_variance",
+        "reasons": [
+          "خرطوشة حبر أسود: billed at 421.38, ordered at 376.23"
+        ],
+        "po_id": "PO-1203"
+      },
+      {
+        "invoice_id": "INV-73039",
+        "vendor": "الوادي للحلول الرقمية",
+        "total": 77805.29,
+        "label": "no_po",
+        "reasons": [
+          "line not on the order: فأرة بدون سلك",
+          "line not on the order: لوحة مفاتيح عربية",
+          "line not on the order: لوحة مفاتيح عربية"
+        ],
+        "po_id": "PO-7819"
+      },
+      {
+        "invoice_id": "INV-73739",
+        "vendor": "الوادي للحلول الرقمية",
+        "total": 6815.16,
+        "label": "no_po",
+        "reasons": [
+          "no purchase order covers this supplier and these lines"
+        ]
+      }
+    ]
+  },
+  "exceptions": [
+    {
+      "invoice_id": "INV-95710",
+      "vendor": "شركة النيل للتقنية",
+      "total": 50165.93,
+      "label": "price_variance",
+      "reasons": [
+        "ماوس لاسلكي: billed at 4400.52, ordered at 3929.04"
+      ],
+      "po_id": "PO-2485"
+    },
+    {
+      "invoice_id": "INV-14673",
+      "vendor": "شركة النيل للتقنية",
+      "total": 96699.36,
+      "label": "qty_variance",
+      "reasons": [
+        "ورق تصوير A4 رزمة 500: billed 40, received 39"
+      ],
+      "po_id": "PO-3580"
+    },
+    {
+      "invoice_id": "INV-87458",
+      "vendor": "شركة النيل للتقنية",
+      "total": 3731.68,
+      "label": "no_po",
+      "reasons": [
+        "no purchase order covers this supplier and these lines"
+      ]
+    },
+    {
+      "invoice_id": "INV-20905",
+      "vendor": "مؤسسة الأمل للتوريدات",
+      "total": 14958.97,
+      "label": "duplicate",
+      "reasons": [
+        "same supplier and total as INV-82255 within 7 days"
+      ]
+    },
+    {
+      "invoice_id": "INV-37984",
+      "vendor": "مؤسسة الأمل للتوريدات",
+      "total": 4330.3,
+      "label": "price_variance",
+      "reasons": [
+        "ورق تصوير A4 رزمة 500: billed at 3798.51, ordered at 3391.53"
+      ],
+      "po_id": "PO-5766"
+    },
+    {
+      "invoice_id": "INV-11985",
+      "vendor": "مؤسسة الأمل للتوريدات",
+      "total": 32444.97,
+      "label": "qty_variance",
+      "reasons": [
+        "هارد خارجي 1 تيرا: billed 5, received 4"
+      ],
+      "po_id": "PO-4436"
+    },
+    {
+      "invoice_id": "INV-33288",
+      "vendor": "النور للخدمات السحابية",
+      "total": 36509.91,
+      "label": "no_po",
+      "reasons": [
+        "no purchase order covers this supplier and these lines"
+      ]
+    },
+    {
+      "invoice_id": "INV-37618",
+      "vendor": "النور للخدمات السحابية",
+      "total": 15230.78,
+      "label": "duplicate",
+      "reasons": [
+        "same supplier and total as INV-12573 within 7 days"
+      ]
+    },
+    {
+      "invoice_id": "INV-58322",
+      "vendor": "النور للخدمات السحابية",
+      "total": 83922.6,
+      "label": "price_variance",
+      "reasons": [
+        "حبر طابعة أسود: billed at 1339.35, ordered at 1195.85"
+      ],
+      "po_id": "PO-5231"
+    },
+    {
+      "invoice_id": "INV-90012",
+      "vendor": "شركة الدلتا للتجارة",
+      "total": 130511.94,
+      "label": "qty_variance",
+      "reasons": [
+        "ماوس لاسلكي: billed 2, received 1"
+      ],
+      "po_id": "PO-7089"
+    },
+    {
+      "invoice_id": "INV-73244",
+      "vendor": "شركة الدلتا للتجارة",
+      "total": 8282.73,
+      "label": "no_po",
+      "reasons": [
+        "no purchase order covers this supplier and these lines"
+      ]
+    },
+    {
+      "invoice_id": "INV-90517",
+      "vendor": "شركة الدلتا للتجارة",
+      "total": 265759.67,
+      "label": "duplicate",
+      "reasons": [
+        "same supplier and total as INV-90723 within 7 days"
+      ]
+    },
+    {
+      "invoice_id": "INV-78411",
+      "vendor": "الصفا للأجهزة المكتبية",
+      "total": 32182.02,
+      "label": "price_variance",
+      "reasons": [
+        "دباسة مكتب: billed at 2386.78, ordered at 2131.05"
+      ],
+      "po_id": "PO-1763"
+    },
+    {
+      "invoice_id": "INV-50868",
+      "vendor": "الصفا للأجهزة المكتبية",
+      "total": 2174.04,
+      "label": "qty_variance",
+      "reasons": [
+        "كابل شبكة 3 متر: billed 1, received 0"
+      ],
+      "po_id": "PO-3299"
+    },
+    {
+      "invoice_id": "INV-51799",
+      "vendor": "الصفا للأجهزة المكتبية",
+      "total": 2707.32,
+      "label": "no_po",
+      "reasons": [
+        "no purchase order covers this supplier and these lines"
+      ]
+    },
+    {
+      "invoice_id": "INV-64677",
+      "vendor": "الصفا للأجهزة المكتبية",
+      "total": 176954.32,
+      "label": "duplicate",
+      "reasons": [
+        "same supplier and total as INV-20180 within 7 days"
+      ]
+    },
+    {
+      "invoice_id": "INV-43712",
+      "vendor": "الوادي للحلول الرقمية",
+      "total": 480.37,
+      "label": "price_variance",
+      "reasons": [
+        "حبر طابعة أسود: billed at 421.38, ordered at 376.23"
+      ],
+      "po_id": "PO-1203"
+    },
+    {
+      "invoice_id": "INV-73039",
+      "vendor": "الوادي للحلول الرقمية",
+      "total": 77805.29,
+      "label": "qty_variance",
+      "reasons": [
+        "ماوس لاسلكي: billed 20, received 19"
+      ],
+      "po_id": "PO-7819"
+    },
+    {
+      "invoice_id": "INV-73739",
+      "vendor": "الوادي للحلول الرقمية",
+      "total": 6815.16,
+      "label": "no_po",
+      "reasons": [
+        "no purchase order covers this supplier and these lines"
+      ]
+    }
+  ],
+  "thresholds": {
+    "price_tolerance": 0.02,
+    "duplicate_days": 7,
+    "match_threshold": 0.34
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.2,
+      "planted": {
+        "accuracy": 1.0,
+        "no_po_fp": 0,
+        "no_po_fn": 0
+      },
+      "hostile": {
+        "accuracy": 0.6786,
+        "no_po_fp": 9,
+        "no_po_fn": 0
+      }
+    },
+    {
+      "threshold": 0.3,
+      "planted": {
+        "accuracy": 1.0,
+        "no_po_fp": 0,
+        "no_po_fn": 0
+      },
+      "hostile": {
+        "accuracy": 0.6071,
+        "no_po_fp": 11,
+        "no_po_fn": 0
+      }
+    },
+    {
+      "threshold": 0.34,
+      "planted": {
+        "accuracy": 1.0,
+        "no_po_fp": 0,
+        "no_po_fn": 0
+      },
+      "hostile": {
+        "accuracy": 0.4286,
+        "no_po_fp": 16,
+        "no_po_fn": 0
+      }
+    },
+    {
+      "threshold": 0.45,
+      "planted": {
+        "accuracy": 1.0,
+        "no_po_fp": 0,
+        "no_po_fn": 0
+      },
+      "hostile": {
+        "accuracy": 0.4286,
+        "no_po_fp": 16,
+        "no_po_fn": 0
+      }
+    },
+    {
+      "threshold": 0.6,
+      "planted": {
+        "accuracy": 1.0,
+        "no_po_fp": 0,
+        "no_po_fn": 0
+      },
+      "hostile": {
+        "accuracy": 0.3571,
+        "no_po_fp": 18,
+        "no_po_fn": 0
+      }
+    },
+    {
+      "threshold": 0.8,
+      "planted": {
+        "accuracy": 1.0,
+        "no_po_fp": 0,
+        "no_po_fn": 0
+      },
+      "hostile": {
+        "accuracy": 0.3214,
+        "no_po_fp": 19,
+        "no_po_fn": 0
+      }
+    }
+  ]
+}

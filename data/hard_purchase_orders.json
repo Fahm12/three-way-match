@@ -1,0 +1,464 @@
+[
+ {
+  "po_id": "PO-8411",
+  "vendor": "شركة النيل للتقنية",
+  "date": "2026-11-18",
+  "lines": [
+   {
+    "line_id": "PO-8411-1",
+    "description": "شاشة 27 بوصة",
+    "qty": 5,
+    "unit_price": 2038.75
+   },
+   {
+    "line_id": "PO-8411-2",
+    "description": "كيبورد عربي",
+    "qty": 2,
+    "unit_price": 750.87
+   },
+   {
+    "line_id": "PO-8411-3",
+    "description": "خدمة صيانة شهرية",
+    "qty": 5,
+    "unit_price": 2525.08
+   },
+   {
+    "line_id": "PO-8411-4",
+    "description": "كرسي مكتب دوار",
+    "qty": 2,
+    "unit_price": 390.08
+   }
+  ]
+ },
+ {
+  "po_id": "PO-2485",
+  "vendor": "شركة النيل للتقنية",
+  "date": "2026-11-18",
+  "lines": [
+   {
+    "line_id": "PO-2485-1",
+    "description": "ماوس لاسلكي",
+    "qty": 10,
+    "unit_price": 3929.04
+   }
+  ]
+ },
+ {
+  "po_id": "PO-3580",
+  "vendor": "شركة النيل للتقنية",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "line_id": "PO-3580-1",
+    "description": "ورق تصوير A4 رزمة 500",
+    "qty": 40,
+    "unit_price": 2120.6
+   }
+  ]
+ },
+ {
+  "po_id": "PO-4116",
+  "vendor": "شركة النيل للتقنية",
+  "date": "2026-11-08",
+  "lines": [
+   {
+    "line_id": "PO-4116-1",
+    "description": "ماوس لاسلكي",
+    "qty": 40,
+    "unit_price": 1863.78
+   }
+  ]
+ },
+ {
+  "po_id": "PO-9188",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "line_id": "PO-9188-1",
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 5,
+    "unit_price": 2624.38
+   }
+  ]
+ },
+ {
+  "po_id": "PO-5161",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "date": "2026-11-11",
+  "lines": [
+   {
+    "line_id": "PO-5161-1",
+    "description": "حبر طابعة أسود",
+    "qty": 10,
+    "unit_price": 1166.82
+   },
+   {
+    "line_id": "PO-5161-2",
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 10,
+    "unit_price": 3068.66
+   }
+  ]
+ },
+ {
+  "po_id": "PO-5766",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "date": "2026-11-13",
+  "lines": [
+   {
+    "line_id": "PO-5766-1",
+    "description": "ورق تصوير A4 رزمة 500",
+    "qty": 1,
+    "unit_price": 3391.53
+   }
+  ]
+ },
+ {
+  "po_id": "PO-4436",
+  "vendor": "مؤسسة الأمل للتوريدات",
+  "date": "2026-11-02",
+  "lines": [
+   {
+    "line_id": "PO-4436-1",
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 5,
+    "unit_price": 3921.73
+   },
+   {
+    "line_id": "PO-4436-2",
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 5,
+    "unit_price": 306.06
+   },
+   {
+    "line_id": "PO-4436-3",
+    "description": "كرسي مكتب دوار",
+    "qty": 2,
+    "unit_price": 3117.37
+   },
+   {
+    "line_id": "PO-4436-4",
+    "description": "كابل شبكة 3 متر",
+    "qty": 3,
+    "unit_price": 362.27
+   }
+  ]
+ },
+ {
+  "po_id": "PO-7718",
+  "vendor": "النور للخدمات السحابية",
+  "date": "2026-11-04",
+  "lines": [
+   {
+    "line_id": "PO-7718-1",
+    "description": "ورق تصوير A4 رزمة 500",
+    "qty": 2,
+    "unit_price": 2832.46
+   },
+   {
+    "line_id": "PO-7718-2",
+    "description": "ماوس لاسلكي",
+    "qty": 1,
+    "unit_price": 1867.79
+   }
+  ]
+ },
+ {
+  "po_id": "PO-7469",
+  "vendor": "النور للخدمات السحابية",
+  "date": "2026-11-14",
+  "lines": [
+   {
+    "line_id": "PO-7469-1",
+    "description": "خدمة صيانة شهرية",
+    "qty": 1,
+    "unit_price": 1090.13
+   },
+   {
+    "line_id": "PO-7469-2",
+    "description": "نسخ احتياطي شهري",
+    "qty": 10,
+    "unit_price": 1227.02
+   }
+  ]
+ },
+ {
+  "po_id": "PO-4068",
+  "vendor": "النور للخدمات السحابية",
+  "date": "2026-11-13",
+  "lines": [
+   {
+    "line_id": "PO-4068-1",
+    "description": "أظرف بريد كبيرة",
+    "qty": 1,
+    "unit_price": 3957.37
+   }
+  ]
+ },
+ {
+  "po_id": "PO-5231",
+  "vendor": "النور للخدمات السحابية",
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "line_id": "PO-5231-1",
+    "description": "حبر طابعة أسود",
+    "qty": 40,
+    "unit_price": 1195.85
+   },
+   {
+    "line_id": "PO-5231-2",
+    "description": "شاشة 27 بوصة",
+    "qty": 1,
+    "unit_price": 374.12
+   },
+   {
+    "line_id": "PO-5231-3",
+    "description": "شاشة 27 بوصة",
+    "qty": 20,
+    "unit_price": 983.41
+   }
+  ]
+ },
+ {
+  "po_id": "PO-7089",
+  "vendor": "شركة الدلتا للتجارة",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "line_id": "PO-7089-1",
+    "description": "ماوس لاسلكي",
+    "qty": 2,
+    "unit_price": 3837.15
+   },
+   {
+    "line_id": "PO-7089-2",
+    "description": "اشتراك استضافة سنوي",
+    "qty": 40,
+    "unit_price": 2304.67
+   },
+   {
+    "line_id": "PO-7089-3",
+    "description": "دباسة مكتب",
+    "qty": 5,
+    "unit_price": 743.57
+   },
+   {
+    "line_id": "PO-7089-4",
+    "description": "اشتراك استضافة سنوي",
+    "qty": 3,
+    "unit_price": 3635.07
+   }
+  ]
+ },
+ {
+  "po_id": "PO-5087",
+  "vendor": "شركة الدلتا للتجارة",
+  "date": "2026-11-07",
+  "lines": [
+   {
+    "line_id": "PO-5087-1",
+    "description": "كيبورد عربي",
+    "qty": 20,
+    "unit_price": 2521.47
+   },
+   {
+    "line_id": "PO-5087-2",
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 2,
+    "unit_price": 2752.59
+   }
+  ]
+ },
+ {
+  "po_id": "PO-7416",
+  "vendor": "شركة الدلتا للتجارة",
+  "date": "2026-11-09",
+  "lines": [
+   {
+    "line_id": "PO-7416-1",
+    "description": "ماوس لاسلكي",
+    "qty": 40,
+    "unit_price": 3620.72
+   },
+   {
+    "line_id": "PO-7416-2",
+    "description": "نسخ احتياطي شهري",
+    "qty": 3,
+    "unit_price": 2087.5
+   },
+   {
+    "line_id": "PO-7416-3",
+    "description": "دباسة مكتب",
+    "qty": 20,
+    "unit_price": 3909.06
+   },
+   {
+    "line_id": "PO-7416-4",
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 2,
+    "unit_price": 1925.01
+   }
+  ]
+ },
+ {
+  "po_id": "PO-2214",
+  "vendor": "شركة الدلتا للتجارة",
+  "date": "2026-11-09",
+  "lines": [
+   {
+    "line_id": "PO-2214-1",
+    "description": "حبر طابعة أسود",
+    "qty": 2,
+    "unit_price": 2999.71
+   },
+   {
+    "line_id": "PO-2214-2",
+    "description": "أظرف بريد كبيرة",
+    "qty": 3,
+    "unit_price": 1654.53
+   }
+  ]
+ },
+ {
+  "po_id": "PO-1763",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "date": "2026-11-06",
+  "lines": [
+   {
+    "line_id": "PO-1763-1",
+    "description": "دباسة مكتب",
+    "qty": 3,
+    "unit_price": 2131.05
+   },
+   {
+    "line_id": "PO-1763-2",
+    "description": "نسخ احتياطي شهري",
+    "qty": 1,
+    "unit_price": 1458.15
+   },
+   {
+    "line_id": "PO-1763-3",
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 5,
+    "unit_price": 3922.27
+   }
+  ]
+ },
+ {
+  "po_id": "PO-3299",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "date": "2026-11-19",
+  "lines": [
+   {
+    "line_id": "PO-3299-1",
+    "description": "كابل شبكة 3 متر",
+    "qty": 1,
+    "unit_price": 1907.05
+   }
+  ]
+ },
+ {
+  "po_id": "PO-1549",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "date": "2026-11-01",
+  "lines": [
+   {
+    "line_id": "PO-1549-1",
+    "description": "كرسي مكتب دوار",
+    "qty": 5,
+    "unit_price": 283.07
+   }
+  ]
+ },
+ {
+  "po_id": "PO-7025",
+  "vendor": "الصفا للأجهزة المكتبية",
+  "date": "2026-11-02",
+  "lines": [
+   {
+    "line_id": "PO-7025-1",
+    "description": "كابل شبكة 3 متر",
+    "qty": 40,
+    "unit_price": 3854.07
+   },
+   {
+    "line_id": "PO-7025-2",
+    "description": "ماوس لاسلكي",
+    "qty": 3,
+    "unit_price": 353.43
+   }
+  ]
+ },
+ {
+  "po_id": "PO-1495",
+  "vendor": "الوادي للحلول الرقمية",
+  "date": "2026-11-16",
+  "lines": [
+   {
+    "line_id": "PO-1495-1",
+    "description": "هارد خارجي 1 تيرا",
+    "qty": 10,
+    "unit_price": 2654.13
+   }
+  ]
+ },
+ {
+  "po_id": "PO-1203",
+  "vendor": "الوادي للحلول الرقمية",
+  "date": "2026-11-20",
+  "lines": [
+   {
+    "line_id": "PO-1203-1",
+    "description": "حبر طابعة أسود",
+    "qty": 1,
+    "unit_price": 376.23
+   }
+  ]
+ },
+ {
+  "po_id": "PO-7819",
+  "vendor": "الوادي للحلول الرقمية",
+  "date": "2026-11-11",
+  "lines": [
+   {
+    "line_id": "PO-7819-1",
+    "description": "ماوس لاسلكي",
+    "qty": 20,
+    "unit_price": 2781.21
+   },
+   {
+    "line_id": "PO-7819-2",
+    "description": "كيبورد عربي",
+    "qty": 5,
+    "unit_price": 1858.55
+   },
+   {
+    "line_id": "PO-7819-3",
+    "description": "كيبورد عربي",
+    "qty": 1,
+    "unit_price": 2082.01
+   },
+   {
+    "line_id": "PO-7819-4",
+    "description": "حبر طابعة أسود",
+    "qty": 1,
+    "unit_price": 1251.29
+   }
+  ]
+ },
+ {
+  "po_id": "PO-1365",
+  "vendor": "الوادي للحلول الرقمية",
+  "date": "2026-11-08",
+  "lines": [
+   {
+    "line_id": "PO-1365-1",
+    "description": "لابتوب نيل بوك برو 14",
+    "qty": 5,
+    "unit_price": 3123.09
+   }
+  ]
+ }
+]
