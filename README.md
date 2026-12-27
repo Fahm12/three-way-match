@@ -1,5 +1,7 @@
 # Three-way match: order, receipt, invoice
 
+**Built by Fahmy Waleed** · [LinkedIn](https://www.linkedin.com/in/fahmy-waleed/) · [GitHub](https://github.com/Fahm12)
+
 Before a supplier gets paid, an accountant checks three documents against each
 other: what was ordered, what arrived, and what was billed. This repo does that
 check and, more usefully, measures the one thing that decides whether such a tool
